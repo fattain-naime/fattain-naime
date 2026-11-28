@@ -49,15 +49,15 @@ With deep roots in **full-stack engineering**, **cybersecurity research**, and *
 <table align="center">
   <tr>
     <td align="center" width="200">
-      <h3>2000+</h3>
+      <h3>3,100+</h3>
       <p>🤝 Clients Served</p>
     </td>
     <td align="center" width="200">
-      <h3>2500+</h3>
+      <h3>2,900</h3>
       <p>🚀 Projects Delivered</p>
     </td>
     <td align="center" width="200">
-      <h3>1000+</h3>
+      <h3>1,800+</h3>
       <p>👥 Platform Users</p>
     </td>
     <td align="center" width="200">
